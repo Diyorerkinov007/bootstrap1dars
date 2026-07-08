@@ -1,0 +1,14 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.banner__carousel{
+    width: 80%;
+    /*height: 500px;*/
+    margin: 30px auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
